@@ -1,10 +1,41 @@
 Let's use this space to talk TopoFlow!
 
-# Issues
+# General Issues
 
-1. Should the Diversions component have exchange items?
-1. The Diversions and DiversionsFraction components need (?) source, sink and canal information files. Can't find any.
-1. Diversions doesn't have an `n_steps` parameter. A comment near the top of **diversions_base.py** leads me to believe that the component only executes once. Otherwise, how does it know when to stop? It does have a `dt` parameter.
 1. Track down netCDF issues (sometimes TopoFlow complains that it can't write a netCDF file. Yet it does.)
 1. What to do about components with adaptive time steps? Nothing?
-1. Should the D8_Local component provide the flow codes and initial DEM used by Erode_D8_Local? It currently doesn't provide any exchange items. However, the DEM it produces can be uploaded manually into the Erode component.
+
+## Diversions and DiversionsFraction
+
+The Diversions and DiversionsFraction components need (?) source, sink and canal information files. Can't find any.
+
+Diversions doesn't have an `n_steps` parameter. A comment near the top of **diversions_base.py** leads me to believe that the component only executes once. Otherwise, how does it know when to stop? It does have a `dt` parameter.
+
+Should the Diversions component have exchange items?
+
+I think Diversions should be nixed as a component.
+
+## D8_Local and D8_Global
+
+Should the D8_Local component provide the flow codes and initial DEM used by Erode_D8_Local? 
+It currently doesn't provide any exchange items. 
+However, the DEM it produces can be uploaded manually into the Erode component.
+
+## InfilRichards1D
+
+In other TopoFlow components, 
+if a parameter is a scalar,
+its value is broadcast across the 2D grid used by the component.
+In InfilRichards1D, 
+the scalar value is instead broadcast across a 1D array
+with size equal to the sum of `nz_val[i]` for `i` in `n_layers`
+(e.g., in the Treynor example,
+`n_layers` is 3 and each `nz_val` is 20, 
+so the size of the array is 60.)
+This doesn't work with the Babelized `get_value` method,
+which expects variables to have the size of the grid
+(e.g., 1276 in the Treynor example).
+
+
+
+ 

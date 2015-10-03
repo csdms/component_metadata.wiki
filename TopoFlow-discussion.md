@@ -1,6 +1,6 @@
 Let's use this space to talk TopoFlow!
 
-# General Issues
+# Issues
 
 1. Track down netCDF issues (sometimes TopoFlow complains that it can't write a netCDF file. Yet it does.)
 1. What to do about components with adaptive time steps? Nothing?

@@ -43,3 +43,12 @@ while most of the other components use seconds.
 We'll have to translate the time units
 if we want the Erode components to couple with the others.
 @mcflugen has done something like this for HydroTrend.
+
+## TopoFlow
+
+The TopoFlow component was the driver in CMT.
+Though it's not necessary here,
+it does have settings for specifying the stop condition.
+We should figure out how to implement these stop conditions
+and propagate them to any components that are coupled
+to this component.

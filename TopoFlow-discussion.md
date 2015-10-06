@@ -1,11 +1,11 @@
 Let's use this space to talk TopoFlow!
 
-# Issues
+# General Issues
 
 1. Track down netCDF issues (sometimes TopoFlow complains that it can't write a netCDF file. Yet it does.)
 1. What to do about components with adaptive time steps? Nothing?
 
-## Diversions and DiversionsFraction
+# Diversions and DiversionsFraction
 
 The Diversions and DiversionsFraction components need (?) source, sink and canal information files. Can't find any.
 
@@ -15,13 +15,13 @@ Should the Diversions component have exchange items?
 
 I think Diversions should be nixed as a component.
 
-## D8_Local and D8_Global
+# D8_Local and D8_Global
 
 Should the D8_Local component provide the flow codes and initial DEM used by Erode_D8_Local? 
 It currently doesn't provide any exchange items. 
 However, the DEM it produces can be uploaded manually into the Erode component.
 
-## InfilRichards1D
+# InfilRichards1D
 
 In other TopoFlow components, 
 if a parameter is a scalar,
@@ -36,6 +36,10 @@ This doesn't work with the Babelized `get_value` method,
 which expects variables to have the size of the grid
 (e.g., 1276 in the Treynor example).
 
+# Erode_D8_Local and Erode_D8_Global
 
-
- 
+The Erode components use years as the time step unit,
+while most of the other components use seconds.
+We'll have to translate the time units
+if we want the Erode components to couple with the others.
+@mcflugen has done something like this for HydroTrend.

@@ -5,9 +5,11 @@ Let's use this space to talk TopoFlow!
 1. Track down netCDF issues (sometimes TopoFlow complains that it
    can't write a netCDF file. Yet it does.)
 1. What to do about components with adaptive time steps? Nothing?
-1. We should test *every* exchange item for every component to make
+1. We should test *every* exchange item for *every* component to make
    sure they work. I've found a number of exchange items that are
    listed, but don't exist in the TopoFlow source code.
+1. We should talk to @overeem about her old TopoFlow labs from CMT,
+   and how they can be translated to WMT.
 
 ## Diversions and DiversionsFraction
 

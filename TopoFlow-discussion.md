@@ -9,7 +9,9 @@ Let's use this space to talk TopoFlow!
    sure they work. I've found a number of exchange items that are
    listed, but don't exist in the TopoFlow source code.
 1. We should talk to @overeem about her old TopoFlow labs from CMT,
-   and how they can be translated to WMT.
+   and how they can be translated to WMT. [@Elchin is doing this.]
+1. I bet we could auto-generate **.rti** files from input
+   parameters. This would save the user from the annoying upload.
 
 ## Diversions and DiversionsFraction
 

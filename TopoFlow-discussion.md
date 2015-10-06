@@ -58,3 +58,7 @@ it does have settings for specifying the stop condition.
 We should figure out how to implement these stop conditions
 and propagate them to any components that are coupled
 to this component.
+
+## Gc2d
+
+The Gc2d component requires 'H0_file - Init Ice Depth' file. 

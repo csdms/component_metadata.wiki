@@ -14,6 +14,12 @@ Let's use this space to talk TopoFlow!
    parameters. This would save the user from the annoying upload.
 1. We should test coupling between components. [@mdpiper has
    coupled Meteorology and SnowDegreeDay]
+1. The following components should be disabled (and I don't have a 
+   clever way of doing this yet; I've just deleted them from the 
+   clone of the component_metadata repo in the WMT database server.):
+    - DataHIS
+    - InfilBeven
+    - TestService
 
 ## Diversions and DiversionsFraction
 

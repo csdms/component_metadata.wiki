@@ -78,3 +78,50 @@ File "/home/csdms/wmt/topoflow.0/cache/topoflow-12d38ce246/topoflow/components/g
     (MASS_BALANCE_TOGGLE == MassBalance.D18O_TIME_SERIES):
 	AttributeError: class MassBalance has no attribute 'D18O_TIME_SERIES'
 ```
+
+Also, there's something amiss with time stepping.
+For example:
+
+```
+In [1]: from cmt.components import GC2D
+
+In [2]: component = GC2D()
+
+In [3]: component.initialize('ice_gc2d.cfg')
+
+Ice component: Initializing...
+Reading GC2D input from grid file...
+Imported netCDF4 version: 1.1.9
+
+In [4]: component.get_start_time()
+Out[4]: 0.0
+
+In [5]: component.get_end_time()
+Out[5]: 1.0
+
+In [6]: component.get_current_time()
+Out[6]: 0.0
+
+In [7]: component.update(1.0)
+/home/csdms/wmt/topoflow.0/cache/topoflow-12d38ce246/topoflow/components/gc2d.py:500: RuntimeWarning: invalid value encountered in divide
+  xcmpnt = numpy.choose( numpy.abs(taubX)<1e-5 , ( taubxX / taubX , 0. ) )
+  /home/csdms/wmt/topoflow.0/cache/topoflow-12d38ce246/topoflow/components/gc2d.py:501: RuntimeWarning: invalid value encountered in divide
+    ycmpnt = numpy.choose( numpy.abs(taubY)<1e-5 , ( taubyY / taubY , 0. ) )
+	/home/csdms/wmt/topoflow.0/cache/topoflow-12d38ce246/topoflow/utils/ncgs_files.py:435: FutureWarning: comparison to `None` will result in an elementwise object comparison in the future.
+	  if (time == None):
+	  /home/csdms/wmt/topoflow.0/opt/conda/envs/wmt/lib/python2.7/site-packages/numpy/core/fromnumeric.py:2507: VisibleDeprecationWarning: `rank` is deprecated; use the `ndim` attribute or function instead. To find the rank of a matrix see `numpy.linalg.matrix_rank`.
+	    VisibleDeprecationWarning)
+
+In [8]: component.get_current_time()
+Out[8]: 4.400439999999998
+
+In [9]: component.update(1.0)
+
+In [10]: component.get_current_time()
+Out[10]: 4.800479999999998
+
+In [11]: component.update(1.0)
+
+In [12]: component.get_current_time()
+Out[12]: 5.200519999999997
+```

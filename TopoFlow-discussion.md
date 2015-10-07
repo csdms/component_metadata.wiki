@@ -63,3 +63,12 @@ We should figure out how to implement these stop conditions
 and propagate them to any components that are coupled
 to this component.
 
+## GC2D
+
+Fails to produce output with error:
+
+```
+File "/home/csdms/wmt/topoflow.0/cache/topoflow-12d38ce246/topoflow/components/gc2d.py", line 844, in mass_balance
+    (MASS_BALANCE_TOGGLE == MassBalance.D18O_TIME_SERIES):
+	AttributeError: class MassBalance has no attribute 'D18O_TIME_SERIES'
+```

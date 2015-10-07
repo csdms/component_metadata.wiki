@@ -62,7 +62,7 @@ if we want the Erode components to couple with the others.
 
 It looks like Erode_D8_Global is not producing output files
 based on the exchange items; e.g., 
-** land_surface__initial_elevation.nc**.
+**land_surface__initial_elevation.nc**.
 
 ## TopoFlow
 

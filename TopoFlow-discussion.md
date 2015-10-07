@@ -12,6 +12,8 @@ Let's use this space to talk TopoFlow!
    and how they can be translated to WMT. [@Elchin is doing this.]
 1. I bet we could auto-generate **.rti** files from input
    parameters. This would save the user from the annoying upload.
+1. We should test coupling between components. [@mdpiper has
+   coupled Meteorology and SnowDegreeDay]
 
 ## Diversions and DiversionsFraction
 

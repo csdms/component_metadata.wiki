@@ -105,12 +105,12 @@ Out[6]: 0.0
 In [7]: component.update(1.0)
 /home/csdms/wmt/topoflow.0/cache/topoflow-12d38ce246/topoflow/components/gc2d.py:500: RuntimeWarning: invalid value encountered in divide
   xcmpnt = numpy.choose( numpy.abs(taubX)<1e-5 , ( taubxX / taubX , 0. ) )
-  /home/csdms/wmt/topoflow.0/cache/topoflow-12d38ce246/topoflow/components/gc2d.py:501: RuntimeWarning: invalid value encountered in divide
-    ycmpnt = numpy.choose( numpy.abs(taubY)<1e-5 , ( taubyY / taubY , 0. ) )
-	/home/csdms/wmt/topoflow.0/cache/topoflow-12d38ce246/topoflow/utils/ncgs_files.py:435: FutureWarning: comparison to `None` will result in an elementwise object comparison in the future.
-	  if (time == None):
-	  /home/csdms/wmt/topoflow.0/opt/conda/envs/wmt/lib/python2.7/site-packages/numpy/core/fromnumeric.py:2507: VisibleDeprecationWarning: `rank` is deprecated; use the `ndim` attribute or function instead. To find the rank of a matrix see `numpy.linalg.matrix_rank`.
-	    VisibleDeprecationWarning)
+/home/csdms/wmt/topoflow.0/cache/topoflow-12d38ce246/topoflow/components/gc2d.py:501: RuntimeWarning: invalid value encountered in divide
+  ycmpnt = numpy.choose( numpy.abs(taubY)<1e-5 , ( taubyY / taubY , 0. ) )
+/home/csdms/wmt/topoflow.0/cache/topoflow-12d38ce246/topoflow/utils/ncgs_files.py:435: FutureWarning: comparison to `None` will result in an elementwise object comparison in the future.
+  if (time == None):
+  /home/csdms/wmt/topoflow.0/opt/conda/envs/wmt/lib/python2.7/site-packages/numpy/core/fromnumeric.py:2507: VisibleDeprecationWarning: `rank` is deprecated; use the `ndim` attribute or function instead. To find the rank of a matrix see `numpy.linalg.matrix_rank`.
+  VisibleDeprecationWarning)
 
 In [8]: component.get_current_time()
 Out[8]: 4.400439999999998

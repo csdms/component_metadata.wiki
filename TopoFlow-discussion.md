@@ -60,6 +60,10 @@ We'll have to translate the time units
 if we want the Erode components to couple with the others.
 @mcflugen has done something like this for HydroTrend.
 
+It looks like Erode_D8_Global is not producing output files
+based on the exchange items; e.g., 
+** land_surface__initial_elevation.nc**.
+
 ## TopoFlow
 
 The TopoFlow component was the driver in CMT.

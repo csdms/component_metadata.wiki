@@ -30,12 +30,15 @@ We should talk to Jon Goodall about what he'd like from TopoFlow in WMT.
 
 ## Diversions and DiversionsFraction
 
-The Diversions and DiversionsFraction components need (?) source, sink and canal information files. Can't find any.
+The Diversions and DiversionsFraction components uses source, sink and canal information files. 
+Can't find any.  
+**Update**: I found sources and canals files in **/home/csdms/models/topoflow/3.1/share/data**.
+I think we could use them to make a sample sinks file, as well.
 
-Diversions doesn't have an `n_steps` parameter. A comment near the top of **diversions_base.py** leads me to believe that the component only executes once. Otherwise, how does it know when to stop? It does have a `dt` parameter.
+Diversions doesn't have an `n_steps` parameter. A comment near the top of **diversions_base.py** leads me to believe that the component only executes once. Otherwise, how does it know when to stop? It does have a `dt` parameter.  
+**Update**: The sources file has `nt` and `nt_max` parameters (where `t` = time).
 
 Should the Diversions component have exchange items?
-
 I think Diversions should be nixed as a component.
 
 ## D8_Local and D8_Global

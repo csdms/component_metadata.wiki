@@ -1,5 +1,10 @@
 Let's use this space to talk TopoFlow!
 
+## Notes
+
+There are additional TopoFlow examples on ***beach***
+in **/home/csdms/models/topoflow/3.1/share/data**.
+
 ## General Issues
 
 1. Track down netCDF issues (sometimes TopoFlow complains that it

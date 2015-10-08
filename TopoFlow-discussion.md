@@ -5,6 +5,8 @@ Let's use this space to talk TopoFlow!
 There are additional TopoFlow examples on ***beach***
 in **/home/csdms/models/topoflow/3.1/share/data**.
 
+We should talk to Jon Goodall about what he'd like from TopoFlow in WMT.
+
 ## General Issues
 
 1. Track down netCDF issues (sometimes TopoFlow complains that it

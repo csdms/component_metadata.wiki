@@ -139,3 +139,9 @@ In [11]: component.update(1.0)
 In [12]: component.get_current_time()
 Out[12]: 5.200519999999997
 ```
+
+## Channels components
+
+@peckhams mentions, in the [Model_help](http://csdms.colorado.edu/wiki/Model_help:TopoFlow-Channels-Diffusive_Wave) pages,
+that all channels components should use grids as inputs.
+We default to scalars.

@@ -9,8 +9,13 @@ We should talk to Jon Goodall about what he'd like from TopoFlow in WMT.
 
 ## General Issues
 
-1. Track down netCDF issues (sometimes TopoFlow complains that it
-   can't write a netCDF file. Yet it does.)
+1. Track down netCDF issues. (Sometimes TopoFlow complains that it
+   can't write a netCDF file.)
+
+   Example: Error occurs in calling **test_erode_d8_global.py**. See **topoflow/utils/model_output.py**, line 175. Failure when `var_name` = 'code', with `units_name` = 'none'. It's `units_name` that's causing the problem. Commenting out line 177 allows the netCDF file to be written.
+
+
+
 1. What to do about components with adaptive time steps? Nothing?
 1. We should test *every* exchange item for *every* component to make
    sure they work. I've found a number of exchange items that are

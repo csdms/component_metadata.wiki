@@ -2,8 +2,9 @@ Let's use this space to talk TopoFlow!
 
 ## Notes
 
-There are additional TopoFlow examples on ***beach***
-in **/home/csdms/models/topoflow/3.1/share/data**.
+We originally pulled TopoFlow files from **/usr/local/cca-tools/projects/topoflow/3.1/src/share/cmt** 
+on **beach**.
+There are additional TopoFlow examples in **/home/csdms/models/topoflow/3.1/share/data**.
 
 We should talk to Jon Goodall about what he'd like from TopoFlow in WMT.
 
